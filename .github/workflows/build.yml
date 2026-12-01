@@ -43,6 +43,12 @@ jobs:
           $bin | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
           # Optional: also expose the exe path as its own variable
           "FFMPEG_PATH=$bin\ffmpeg.exe" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+      
+      - name: Verify
+        shell: pwsh
+        run: |
+          ffmpeg -version
+          & $env:FFMPEG_PATH -version
           
       - name: Restore tools
         run: dotnet tool restore
@@ -96,7 +102,7 @@ jobs:
             artifacts/attachments/testresults/**/*.jpeg
             artifacts/attachments/testresults/**/*.gif
             artifacts/attachments/testresults/**/*.bmp
-            artifacts/attachments/testresults/**/*.avi
+            artifacts/attachments/testresults/**/*.mp4
           if-no-files-found: ignore
         
     
