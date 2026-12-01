@@ -8,7 +8,7 @@
     <Nullable>disable</Nullable>
     <Configurations>Debug;Release;E2ETests;CI</Configurations>
     <LangVersion>13.0</LangVersion>
-    <AppendTargetFrameworkToOutputPath>true</AppendTargetFrameworkToOutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>
 
   <ItemGroup>
