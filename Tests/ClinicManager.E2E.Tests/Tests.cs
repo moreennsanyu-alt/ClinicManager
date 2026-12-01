@@ -20,7 +20,7 @@ public class SampleTests: IDisposable
 
     public SampleTests() {
         FixtureContext.RegisterApplications(
-            new WinApplicationOptions(AppName, @$"{Environment.CurrentDirectory}\..\..\..\..\MainDemo.Win\bin\EasyTest\MainDemo.Win.exe"));
+            new WinApplicationOptions(AppName, @$"{Environment.CurrentDirectory}\..\..\..\..\Src\ClinicManager.Win\bin\Debug\ClinicMgr.exe"));
         
         //FixtureContext.RegisterDatabases(new DatabaseOptions(MainDemoDBName, "MainDemo.NET.XPO_v26.1", server: "(localdb)\\mssqllocaldb"));
     }
