@@ -32,7 +32,18 @@ jobs:
             **/packages.lock.json
             Directory.Packages.props
             Directory.Build.props
-      
+
+      - name: Download ffmpeg
+        shell: pwsh
+        run: |
+          Invoke-WebRequest -Uri "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip" -OutFile ffmpeg.zip
+          Expand-Archive ffmpeg.zip -DestinationPath $env:RUNNER_TEMP
+          $bin = Join-Path $env:RUNNER_TEMP "ffmpeg-master-latest-win64-gpl\bin"
+          # Add to PATH for subsequent steps
+          $bin | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+          # Optional: also expose the exe path as its own variable
+          "FFMPEG_PATH=$bin\ffmpeg.exe" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          
       - name: Restore tools
         run: dotnet tool restore
 
