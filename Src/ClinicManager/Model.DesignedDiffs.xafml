@@ -1,3 +1,21 @@
-﻿<?xml version="1.0" ?>
-<Application Title="PermissionPolicyExample" Logo="ExpressAppLogo" />
-
+<?xml version="1.0" ?>
+<Application Title="Clinic Manager 2027" Logo="ExpressAppLogo"
+             PreferredLanguage="en-US"
+             Skin="WXI">
+  <Options FormStyle="Ribbon"
+           UIType="TabbedMDI"
+           ShowTabImage="True"
+           RibbonOptions-MinimizeRibbon="False" />
+  <NavigationItems NavigationStyle="OfficeNavigationBar"
+                   ShowNavigationItems="True"
+                   StartupNavigationItem="Id="PermissionPolicyRole_ListView">
+    <Items>
+      <Item Id="Settings" Caption="Settings" ImageName="BO_Security">
+        <Items>
+          <Item Id="PermissionPolicyUser_ListView" ViewId="PermissionPolicyUser_ListView" />
+          <Item Id="PermissionPolicyRole_ListView" ViewId="PermissionPolicyRole_ListView" />
+        </Items>
+      </Item>
+    </Items>
+  </NavigationItems>
+</Application>
