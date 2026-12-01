@@ -185,7 +185,7 @@ class Build : FalloutBuild
                     (settings, v) => settings
                         .SetProjectFile(v.project)
                         .SetFramework(v.framework)
-                        .SetProperty("RunWorkingDirectory", ArtifactsDirectory / "bin" / "ClinicManager.Win" / "debug" )
+                        //.SetProperty("RunWorkingDirectory", ArtifactsDirectory / "bin" / "ClinicManager.Win" / "debug" )
 						.SetProcessAdditionalArguments(
                             "--",
 							//"--coverage",
