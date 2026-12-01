@@ -48,7 +48,7 @@ public class SampleTests: IDisposable
         //FixtureContext.DropDB(MainDemoDBName);
         var appContext = FixtureContext.CreateApplicationContext(AppName);
         appContext.RunApplication();
-        appContext.GetForm().FillForm(("User Name", "Sam"));
+        appContext.GetForm().FillForm(("User Name", "Admin"));
         appContext.GetAction("Log In").Execute();
         appContext.Navigate("Roles");
 
