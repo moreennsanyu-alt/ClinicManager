@@ -20,7 +20,7 @@ namespace ClinicManager.Win
         /// The main entry point for the application.
         /// </summary>
         [STAThread]
-        static void Main()
+        static void Main(string[] arguments)
         {
 #if DEBUG
 			DevExpress.ExpressApp.Win.EasyTest.EasyTestRemotingRegistration.Register();
@@ -49,6 +49,9 @@ namespace ClinicManager.Win
                     {
                         e.ObjectSpaceProvider = new MiddleTierServerObjectSpaceProvider(wcfSecuredClient);
                     };
+
+                Initialization.RunSecurityServer(arguments);
+                
                 winApplication.Setup();
                 winApplication.Start();
                 wcfSecuredClient.Dispose();
