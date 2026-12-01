@@ -188,11 +188,13 @@ class Build : FalloutBuild
                         //.SetProperty("RunWorkingDirectory", ArtifactsDirectory / "bin" / "ClinicManager.Win" / "debug" )
 						.SetProcessAdditionalArguments(
                             "--",
-							//"--coverage",
-							//"--coverage-output-format cobertura",
-					        //$"--coverage-output {CoverageDirectory / $"{v.project.Name}_{v.framework}.cobertura.xml"}",
-                            $"--results-directory {TestResultsDirectory}"
-                         )
+							"--coverage",
+							"--coverage-output-format cobertura",
+							$"--coverage-output {CoverageDirectory / $"{v.project.Name}_{v.framework}.cobertura.xml"}",
+                            $"--results-directory {TestResultsDirectory}",
+							"--report-html",
+							$"--report-html-filename {v.project.Name}_{v.framework}.html"
+                          )
                     )
                 );
 				
