@@ -24,12 +24,8 @@ namespace ClinicManager.Win {
                 {
                     // Sets navigation control to NavBar (WinForms)
                     navItems.NavigationStyle = NavigationStyle.NavBar;
-           navItems.NavigationStyle = NavigationStyle.NavBar;
-        navItems.RootGroupsStyle = RootGroupsStyle.OutlookAnimated;
-        navItems.DefaultChildItemsDisplayStyle = ItemsDisplayStyle.List;
-                    
-        // Optional: choose between LargeIcons or List for items inside NavBar groups
-        navItems.DefaultChildItemsDisplayStyle = ItemsDisplayStyle.LargeIcons;
+                    navItems.RootGroupsStyle = RootGroupsStyle.OutlookAnimated;
+                    navItems.DefaultChildItemsDisplayStyle = ItemsDisplayStyle.List;
                 }
              };
         }
