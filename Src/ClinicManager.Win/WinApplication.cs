@@ -18,22 +18,7 @@ namespace ClinicManager.Win {
         public ClinicManagerWinApp() {
             InitializeComponent();
             DelayedViewItemsInitialization = true;
-            SetupComplete += (sender, e) => 
-            {
-                if (this.Model.Options is IModelOptionsWin optionsWin) 
-                {
-                    // Switches the menu style from Standard bars to Ribbon
-                    optionsWin.FormStyle = RibbonFormStyle.Ribbon;
-                }
-                // 2. Cast Model to IModelApplicationNavigationItems first
-                if (this.Model is IModelApplicationNavigationItems appNav &&
-                    appNav.NavigationItems is IModelRootNavigationItems navItems)
-                {
-                    navItems.NavigationStyle = NavigationStyle.NavBar;
-                    navItems.RootGroupsStyle = RootGroupsStyle.OutlookAnimated;
-                    navItems.DefaultChildItemsDisplayStyle = ItemsDisplayStyle.List;
-                }
-             };
+            
         }
         protected override void CreateDefaultObjectSpaceProvider(CreateCustomObjectSpaceProviderEventArgs args) {
             args.ObjectSpaceProvider = new SecuredObjectSpaceProvider(
