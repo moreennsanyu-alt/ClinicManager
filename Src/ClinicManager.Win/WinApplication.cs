@@ -13,6 +13,14 @@ namespace ClinicManager.Win {
         public ClinicManagerWinApp() {
             InitializeComponent();
             DelayedViewItemsInitialization = true;
+            SetupComplete += (sender, e) => 
+            {
+                if (this.Model.Options is IModelOptionsWin optionsWin) 
+                {
+                    // Switches the menu style from Standard bars to Ribbon
+                    optionsWin.FormStyle = RibbonFormStyle.Ribbon;
+                }
+             };
         }
         protected override void CreateDefaultObjectSpaceProvider(CreateCustomObjectSpaceProviderEventArgs args) {
             args.ObjectSpaceProvider = new SecuredObjectSpaceProvider(
