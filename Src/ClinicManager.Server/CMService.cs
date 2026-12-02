@@ -27,6 +27,9 @@ namespace ClinicManager.Server
         {
             DevExpress.Persistent.Base.PasswordCryptographer.EnableRfc2898 = true;
             DevExpress.Persistent.Base.PasswordCryptographer.SupportLegacySha512 = false;
+           
+            Tracing.LocalUserAppDataPath = @$"..\..\..\..\artifacts\testresults";
+            Tracing.Initialize();
         }
         
         public CMService()
