@@ -35,13 +35,5 @@ namespace ClinicManager.Win {
             }
         }
 
-        protected override ShowViewStrategyBase CreateShowViewStrategy() {
-        // Pass true for TabbedMDI, or false for StandardMDI
-        //return new MdiShowViewStrategy(this, true); 
-        
-        // Alternatively:
-        return new ShowInSingleWindowStrategy(this);
-        // return new ShowInMultipleWindowsStrategy(this);
-        }
     }
 }
