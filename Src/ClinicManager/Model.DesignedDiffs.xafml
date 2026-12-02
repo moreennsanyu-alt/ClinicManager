@@ -1,5 +1,2 @@
 <?xml version="1.0" ?>
-<Application Title="Clinic Manager 2027" Logo="ExpressAppLogo" Skin="WXI">
-  <Options FormStyle="Ribbon" UIType="SingleWindowSDI" />
-  <NavigationItems NavigationStyle="OfficeNavigationBar" />
-</Application>
+<Application />
