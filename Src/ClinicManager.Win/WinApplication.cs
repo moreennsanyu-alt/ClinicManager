@@ -11,6 +11,7 @@ using DevExpress.ExpressApp.SystemModule;
 using DevExpress.ExpressApp.Templates.ActionContainers;
 using DevExpress.ExpressApp.Win.SystemModule;
 using DevExpress.XtraBars.Ribbon;
+using DevExpress.ExpressApp.Win.Templates.Navigation;
 
 namespace ClinicManager.Win {
     public partial class ClinicManagerWinApp : WinApplication {
