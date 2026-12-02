@@ -7,6 +7,10 @@ using DevExpress.ExpressApp;
 using DevExpress.ExpressApp.Xpo;
 using DevExpress.ExpressApp.Security.ClientServer;
 using DevExpress.ExpressApp.Security;
+using DevExpress.ExpressApp.SystemModule;
+using DevExpress.ExpressApp.Templates.ActionContainers;
+using DevExpress.ExpressApp.Win.SystemModule;
+using DevExpress.XtraBars.Ribbon;
 
 namespace ClinicManager.Win {
     public partial class ClinicManagerWinApp : WinApplication {
