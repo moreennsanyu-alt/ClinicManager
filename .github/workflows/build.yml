@@ -103,6 +103,8 @@ jobs:
             artifacts/attachments/testresults/**/*.gif
             artifacts/attachments/testresults/**/*.bmp
             artifacts/attachments/testresults/**/*.mp4
+            artifacts/attachments/testresults/**/*.log
+            artifacts/attachments/testresults/**/*.xml
           if-no-files-found: ignore
         
     
