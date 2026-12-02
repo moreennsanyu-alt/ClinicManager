@@ -1,2 +1,6 @@
-<?xml version="1.0" ?>
-<Application />
+<Application>
+  <NavigationItems NavigationStyle="Accordion" />
+  <Options FormStyle="Ribbon" UIType="TabbedMDI" Skin="WXI Compact">
+    <RibbonOptions RibbonControlStyle="Office365" />
+  </Options>
+</Application>
