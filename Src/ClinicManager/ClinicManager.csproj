@@ -5,5 +5,17 @@
     <AssemblyName>ClinicMgrMod</AssemblyName>
     <UseWindowsForms>true</UseWindowsForms>
   </PropertyGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="**\*.svg" />
+        <EmbeddedResource Include="**\*.jpg" />
+        <EmbeddedResource Include="**\*.jpeg" />
+        <EmbeddedResource Include="**\*.png" />
+        <EmbeddedResource Include="**\*.gif" />
+        <EmbeddedResource Include="**\*.png" />
+        <EmbeddedResource Include="**\*.xafml" />
+        <EmbeddedResource Remove="bin\**" />
+    </ItemGroup>
+
   <Import Project="..\..\.paket\Paket.Restore.targets" />
 </Project>
