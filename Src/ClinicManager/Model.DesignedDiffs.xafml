@@ -1,13 +1,5 @@
 <?xml version="1.0" ?>
-<Application Title="Clinic Manager 2027" Logo="ExpressAppLogo"
-             PreferredLanguage="en-US"
-             Skin="WXI">
-  <Options FormStyle="Ribbon"
-           UIType="SingleWindowSDI"
-           RibbonOptions-MinimizeRibbon="False" />
-  <NavigationItems NavigationStyle="OfficeNavigationBar"
-                   ShowNavigationItems="True"
-                  >
-    
-  </NavigationItems>
+<Application Title="Clinic Manager 2027" Logo="ExpressAppLogo" Skin="WXI">
+  <Options FormStyle="Ribbon" UIType="SingleWindowSDI" />
+  <NavigationItems NavigationStyle="OfficeNavigationBar" />
 </Application>
