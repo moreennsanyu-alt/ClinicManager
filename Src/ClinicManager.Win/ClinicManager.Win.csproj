@@ -7,6 +7,30 @@
     <OutputType>WinExe</OutputType>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
   </PropertyGroup>
+
+
+    <ItemGroup>
+        <EmbeddedResource Include="**\*.svg" />
+        <EmbeddedResource Include="**\*.jpg" />
+        <EmbeddedResource Include="**\*.jpeg" />
+        <EmbeddedResource Include="**\*.png" />
+        <EmbeddedResource Include="**\*.gif" />
+        <EmbeddedResource Include="**\*.png" />
+        <EmbeddedResource Include="**\*.xafml" />
+        <EmbeddedResource Remove="bin\**" />
+    </ItemGroup>
+
+
+    <ItemGroup>
+        <EmbeddedResource Remove="Model.xafml" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Content Include="Model.xafml">
+            <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+    </ItemGroup>
+
   <ItemGroup>
     <Reference Include="System.Runtime.Serialization" />
     <Reference Include="System.ServiceModel" />
