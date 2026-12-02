@@ -20,9 +20,10 @@ namespace ClinicManager.Win {
                     // Switches the menu style from Standard bars to Ribbon
                     optionsWin.FormStyle = RibbonFormStyle.Ribbon;
                 }
-                if (this.Model.NavigationItems is IModelRootNavigationItems navItems)
+                // 2. Cast Model to IModelApplicationNavigationItems first
+                if (this.Model is IModelApplicationNavigationItems appNav &&
+                    appNav.NavigationItems is IModelRootNavigationItems navItems)
                 {
-                    // Sets navigation control to NavBar (WinForms)
                     navItems.NavigationStyle = NavigationStyle.NavBar;
                     navItems.RootGroupsStyle = RootGroupsStyle.OutlookAnimated;
                     navItems.DefaultChildItemsDisplayStyle = ItemsDisplayStyle.List;
