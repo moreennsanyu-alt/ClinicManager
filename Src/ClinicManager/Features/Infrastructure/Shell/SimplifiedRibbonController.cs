@@ -2,6 +2,8 @@ using DevExpress.ExpressApp;
 using DevExpress.ExpressApp.Win.Templates;
 using DevExpress.XtraBars.Ribbon;
 
+namespace ClinicManager.Features.Infrastructure.Shell;
+
 public class SimplifiedRibbonController : WindowController {
     protected override void OnActivated() {
         base.OnActivated();
