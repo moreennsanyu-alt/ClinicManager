@@ -11,6 +11,8 @@ using System.Collections;
 using DevExpress.ExpressApp.Security.ClientServer;
 using DevExpress.ExpressApp.Security.ClientServer.Wcf;
 using System.ServiceModel;
+using DevExpress.Utils;
+using DevExpress.XtraEditors;
 
 namespace ClinicManager.Win
 {
@@ -28,6 +30,10 @@ namespace ClinicManager.Win
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             EditModelPermission.AlwaysGranted = System.Diagnostics.Debugger.IsAttached;
+
+            WindowsFormsSettings.CompactUIMode = DefaultBoolean.True;
+            WindowsFormsSettings.AllowRoundedWindowCorners = DefaultBoolean.True;
+            
             if (Tracing.GetFileLocationFromSettings() == DevExpress.Persistent.Base.FileLocation.CurrentUserApplicationDataFolder)
             {
                 Tracing.LocalUserAppDataPath = Application.LocalUserAppDataPath;
