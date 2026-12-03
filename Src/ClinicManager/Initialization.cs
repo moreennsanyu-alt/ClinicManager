@@ -15,7 +15,7 @@ namespace ClinicManager {
         public static Process RunSecurityServer(IEnumerable<string> args) {
             KillServerProcess();
             var proc = new Process();
-            proc.StartInfo.WindowStyle = ProcessWindowStyle.Minimized;
+            //proc.StartInfo.WindowStyle = ProcessWindowStyle.Minimized;
             if(args.Any()) {
                 proc.StartInfo.Arguments = string.Concat(proc.StartInfo.Arguments, " ", string.Join(" ", args.Select(a => "\"" + a + "\"")));
             }
