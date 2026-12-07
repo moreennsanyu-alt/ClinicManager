@@ -1,0 +1,11 @@
+<Window x:Class="ClinicManager.Win.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Login"
+        Height="300"
+        Width="400"
+        WindowStartupLocation="CenterScreen">
+  <Grid>
+    <TextBlock Text="Login" HorizontalAlignment="Center" VerticalAlignment="Center" />
+  </Grid>
+</Window>
