@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableNUnitRunner>true</EnableNUnitRunner>
+    <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <Constant Include="BuildInfo.ApplicationPath" Value="$(ArtifactsPath)\bin\ClinicManager.Win\debug\ClinicMgr.exe" />
+  </ItemGroup>
+  
+<ItemGroup>
+  <PackageReference Include="nunit" />
+  <PackageReference Include="NUnit.Analyzers" />
+  <PackageReference Include="NUnit3TestAdapter" />
+  <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
+  <PackageReference Include="Microsoft.Testing.Extensions.HtmlReport" />
+  <PackageReference Include="Shouldly" />
+  <PackageReference Include="PolySharp" >
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+  </PackageReference>
+  <PackageReference Include="FlaUI.Core.Signed" />
+  <PackageReference Include="FlaUI.UIA3.Signed" />
+  <PackageReference Include="FlaUI.TestUtilities" />
+
+</ItemGroup>
+</Project>
