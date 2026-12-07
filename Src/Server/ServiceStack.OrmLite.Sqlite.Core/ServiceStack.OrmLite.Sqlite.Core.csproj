@@ -22,11 +22,6 @@
     <DefineConstants>$(DefineConstants);NETCORE;NET6_0_OR_GREATER;NET8_0_OR_GREATER;NET10_0_OR_GREATER</DefineConstants>
   </PropertyGroup>
 
-  <ItemGroup>
-      <PackageReference Include="ServiceStack.Common" />
-      <PackageReference Include="ServiceStack.OrmLite" />
-    <PackageReference Include="Microsoft.Data.Sqlite.Core" />
-  </ItemGroup>
 
 </Project>
 
