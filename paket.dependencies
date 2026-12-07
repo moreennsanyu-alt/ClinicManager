@@ -1,12 +1,29 @@
 source https://api.nuget.org/v3/index.json
-source support/nupkg
 
 storage: none
 strategy: min
 lowest_matching: true
 copy_local: true
 specific_version: false
-framework: netstandard2.1,netstandard2.0, net11.0, net11.0-windows,net10.0, net10.0-windows
+framework: netstandard2.1,netstandard2.0,net10.0, net10.0-windows
+
+
+// ---- ServiceStack ----
+nuget ServiceStack 10.5.0
+nuget ServiceStack.Api.OpenApi 10.5.0
+nuget ServiceStack.Client 10.5.0
+nuget ServiceStack.Common 10.5.0
+nuget ServiceStack.Extensions 10.5.0
+nuget ServiceStack.HttpClient 10.5.0
+nuget ServiceStack.Interfaces 10.5.0
+nuget ServiceStack.Jobs 10.5.0
+nuget ServiceStack.Kestrel 10.5.0
+nuget ServiceStack.Logging.Serilog 10.5.0
+nuget ServiceStack.Mvc 10.5.0
+nuget ServiceStack.OrmLite 10.5.0
+nuget ServiceStack.OrmLite.Sqlite 10.5.0
+nuget ServiceStack.Server 10.5.0
+nuget ServiceStack.Text 10.5.0
 
 // ---- Build / versioning ----
 nuget Nerdbank.GitVersioning 3.10.94
