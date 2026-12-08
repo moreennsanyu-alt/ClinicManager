@@ -1,6 +1,6 @@
 using System.Windows.Controls;
 
-namespace ClinicManager.Win;
+namespace ClinicManager.Win.Views;
 
 public partial class MainView : UserControl
 {
