@@ -93,7 +93,6 @@ nuget Microsoft.Extensions.Logging.Console 10.0.16
 nuget Microsoft.Extensions.Options 10.0.16
 nuget Microsoft.Extensions.Options.DataAnnotations 10.0.16
 nuget Microsoft.Extensions.Primitives 10.0.16
-nuget Microsoft.Extensions.Resilience 10.0.16
 nuget Microsoft.Extensions.Configuration.CommandLine 10.0.16
 nuget Microsoft.Extensions.Configuration.EnvironmentVariables 10.0.16
 nuget Microsoft.Extensions.Configuration.FileExtensions 10.0.16
@@ -101,7 +100,6 @@ nuget Microsoft.Extensions.Configuration.UserSecrets 10.0.16
 nuget Microsoft.Extensions.Configuration.Xml 10.0.16
 nuget Microsoft.Extensions.Logging.Debug 10.0.16
 nuget Microsoft.Extensions.Options.ConfigurationExtensions 10.0.16
-nuget Microsoft.Extensions.ServiceDiscovery 10.0.16
 
 nuget Microsoft.AspNetCore.Mvc.Testing 10.0.16
 nuget Microsoft.AspNetCore.OpenApi 10.0.16
