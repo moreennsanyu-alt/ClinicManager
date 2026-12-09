@@ -111,7 +111,7 @@ nuget Microsoft.AspNetCore.OpenApi 10.0.16
 nuget SQLite3MC.PCLRaw.bundle 2.7.1
 
 // ---- BCL / System ----
-nuget Microsoft.Bcl.AsyncInterfaces 10.0.16
+nuget Microsoft.Bcl.AsyncInterfaces 11.0.1
 nuget Microsoft.CodeAnalysis 5.12.0
 nuget Microsoft.VisualBasic 10.3.0
 nuget Microsoft.Windows.Compatibility 10.0.16
