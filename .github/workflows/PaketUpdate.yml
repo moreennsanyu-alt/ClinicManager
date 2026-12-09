@@ -1,0 +1,44 @@
+name: Automatic Paket Update
+
+on:
+  push:
+    paths:
+      - 'paket.dependencies'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  paket-update:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.100'
+
+      - name: Restore Local Tools
+        run: dotnet tool restore
+
+      - name: Run Paket Update
+        run: dotnet paket update
+
+      - name: Commit Paket Update
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paket.lock paket.references
+
+          if (git diff --cached --quiet) {
+            Write-Host "No Paket changes to commit."
+            exit 0
+          }
+
+          git commit -m "chore(deps): update Paket dependencies"
+          git push
