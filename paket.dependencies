@@ -25,6 +25,55 @@ nuget ServiceStack.OrmLite.Sqlite 10.5.0
 nuget ServiceStack.Server 10.5.0
 nuget ServiceStack.Text 10.5.0
 
+// --- Core ---
+nuget Syncfusion.Licensing 35.2.17
+nuget Syncfusion.Shared.WPF 35.2.17
+nuget Syncfusion.Tools.WPF 35.2.17
+nuget Syncfusion.SfSkinManager.WPF 35.2.17
+
+// --- Data / Grids ---
+nuget Syncfusion.SfGrid.WPF 35.2.17
+nuget Syncfusion.SfInput.WPF 35.2.17
+nuget Syncfusion.SfPivotGrid.WPF 35.2.17
+nuget Syncfusion.SfTreeNavigator.WPF 35.2.17
+nuget Syncfusion.SfSpreadsheet.WPF 35.2.17
+
+// --- Charts / Visualization ---
+nuget Syncfusion.SfChart.WPF 35.2.17
+nuget Syncfusion.SfGauge.WPF 35.2.17
+nuget Syncfusion.SfHeatMap.WPF 35.2.17
+nuget Syncfusion.SfMaps.WPF 35.2.17
+nuget Syncfusion.SfTreeMap.WPF 35.2.17
+nuget Syncfusion.SfSmithChart.WPF 35.2.17
+nuget Syncfusion.SfSunburstChart.WPF 35.2.17
+nuget Syncfusion.SfBulletGraph.WPF 35.2.17
+
+// --- Scheduling / Diagrams / Project ---
+nuget Syncfusion.SfScheduler.WPF 35.2.17
+nuget Syncfusion.SfGantt.WPF 35.2.17
+nuget Syncfusion.SfKanban.WPF 35.2.17
+nuget Syncfusion.SfDiagram.WPF 35.2.17
+
+// --- UI components ---
+nuget Syncfusion.SfBusyIndicator.WPF 35.2.17
+nuget Syncfusion.SfProgressBar.WPF 35.2.17
+nuget Syncfusion.SfNavigationDrawer.WPF 35.2.17
+nuget Syncfusion.SfRadialMenu.WPF 35.2.17
+nuget Syncfusion.SfTextInputLayout.WPF 35.2.17
+nuget Syncfusion.SfImageEditor.WPF 35.2.17
+nuget Syncfusion.SfRichTextBoxAdv.WPF 35.2.17
+nuget Syncfusion.SfPdfViewer.WPF 35.2.17
+
+// --- File format libraries ---
+nuget Syncfusion.Pdf.WPF 35.2.17
+nuget Syncfusion.XlsIO.WPF 35.2.17
+nuget Syncfusion.DocIO.WPF 35.2.17
+nuget Syncfusion.Presentation.WPF 35.2.17
+
+// --- Themes (add only the ones you use) ---
+nuget Syncfusion.Themes.Windows11Light.WPF 35.2.17
+nuget Syncfusion.Themes.Windows11Dark.WPF 35.2.17
+
 // ---- Build / versioning ----
 nuget Nerdbank.GitVersioning 3.10.94
 
