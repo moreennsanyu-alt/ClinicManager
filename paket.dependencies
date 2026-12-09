@@ -62,7 +62,7 @@ nuget Syncfusion.SfRadialMenu.WPF 35.2.17
 nuget Syncfusion.SfTextInputLayout.WPF 35.2.17
 nuget Syncfusion.SfImageEditor.WPF 35.2.17
 nuget Syncfusion.SfRichTextBoxAdv.WPF 35.2.17
-nuget Syncfusion.SfPdfViewer.WPF 35.2.17
+nuget Syncfusion.PdfViewer.WPF 35.2.17
 
 // --- File format libraries ---
 nuget Syncfusion.Pdf.WPF 35.2.17
