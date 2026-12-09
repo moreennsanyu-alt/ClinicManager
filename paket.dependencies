@@ -99,7 +99,7 @@ nuget Microsoft.Extensions.Configuration.UserSecrets 10.0.16
 nuget Microsoft.Extensions.Configuration.Xml 10.0.16
 nuget Microsoft.Extensions.Logging.Debug 10.0.16
 nuget Microsoft.Extensions.Options.ConfigurationExtensions 10.0.16
-
+nuget System.Formats.Asn1 11.0.1
 nuget Microsoft.AspNetCore.Mvc.Testing 10.0.16
 nuget Microsoft.AspNetCore.OpenApi 10.0.16
 nuget SQLite3MC.PCLRaw.bundle 2.7.1
