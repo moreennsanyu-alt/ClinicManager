@@ -86,7 +86,6 @@ nuget Microsoft.Extensions.Diagnostics.HealthChecks 10.0.16
 nuget Microsoft.Extensions.Hosting 10.0.16
 nuget Microsoft.Extensions.Hosting.Abstractions 10.0.16
 nuget Microsoft.Extensions.Http 10.0.16
-nuget Microsoft.Extensions.Http.Resilience 10.0.16
 nuget Microsoft.Extensions.Logging 10.0.16
 nuget Microsoft.Extensions.Logging.Abstractions 10.0.16
 nuget Microsoft.Extensions.Logging.Console 10.0.16
