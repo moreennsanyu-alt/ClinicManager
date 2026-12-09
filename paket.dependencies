@@ -34,7 +34,7 @@ nuget Syncfusion.SfSkinManager.WPF 35.2.17
 // --- Data / Grids ---
 nuget Syncfusion.SfGrid.WPF 35.2.17
 nuget Syncfusion.SfInput.WPF 35.2.17
-nuget Syncfusion.SfPivotGrid.WPF 35.2.17
+nuget Syncfusion.PivotTable.Wpf 35.2.17
 nuget Syncfusion.SfTreeNavigator.WPF 35.2.17
 nuget Syncfusion.SfSpreadsheet.WPF 35.2.17
 
