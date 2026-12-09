@@ -50,7 +50,7 @@ nuget Syncfusion.SfBulletGraph.WPF 35.2.17
 
 // --- Scheduling / Diagrams / Project ---
 nuget Syncfusion.SfScheduler.WPF 35.2.17
-nuget Syncfusion.SfGantt.WPF 35.2.17
+nuget Syncfusion.Gantt.WPF 35.2.17
 nuget Syncfusion.SfKanban.WPF 35.2.17
 nuget Syncfusion.SfDiagram.WPF 35.2.17
 
