@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add paket.lock paket.references
+          git add paket.lock
 
           if (git diff --cached --quiet) {
             Write-Host "No Paket changes to commit."
