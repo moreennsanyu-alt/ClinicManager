@@ -25,6 +25,9 @@ nuget ServiceStack.OrmLite.Sqlite 10.5.0
 nuget ServiceStack.Server 10.5.0
 nuget ServiceStack.Text 10.5.0
 
+nuget Microsoft.Extensions.Options.ConfigurationExtensions 10.0.16
+nuget Microsoft.Extensions.Options 10.0.16
+
 // --- Core ---
 nuget Syncfusion.Licensing 35.2.17
 nuget Syncfusion.Shared.WPF 35.2.17
