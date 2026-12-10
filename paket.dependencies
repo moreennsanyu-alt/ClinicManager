@@ -153,6 +153,7 @@ nuget Newtonsoft.Json 13.0.4
 nuget Humanizer.Core 3.0.10
 nuget Utf8StringInterpolation 1.3.2
 nuget ThisAssembly.Constants 2.1.6
+nuget PolySharp 1.17.1
 
 // ---- API docs / PDF / SQLite / installer ----
 nuget Scalar.AspNetCore 2.21.0
