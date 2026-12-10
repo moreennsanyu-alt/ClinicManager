@@ -11,15 +11,6 @@
     <ProjectReference Include="..\..\Server\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
     <ProjectReference Include="..\..\Server\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
     <ProjectReference Include="..\..\Server\ServiceStack.OrmLite.Sqlite.Core\ServiceStack.OrmLite.Sqlite.Core.csproj" />
-   
-
-    <PackageReference Include="NUnit" />
-    <PackageReference Include="NUnit3TestAdapter"  />
-    <PackageReference Include="ServiceStack"  />
-    <PackageReference Include="ServiceStack.OrmLite"  />
-    <PackageReference Include="ServiceStack.Kestrel"  />
-    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
-    <PackageReference Include="Microsoft.Testing.Extensions.HtmlReport" />
   </ItemGroup>
 
 </Project>
