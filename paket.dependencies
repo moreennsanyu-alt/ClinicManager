@@ -24,6 +24,7 @@ nuget ServiceStack.OrmLite 10.5.0
 nuget ServiceStack.OrmLite.Sqlite 10.5.0
 nuget ServiceStack.Server 10.5.0
 nuget ServiceStack.Text 10.5.0
+nuget ServiceStack.OpenApi.Microsoft 10.5.0
 
 nuget System.Collections.Immutable 10.0.16
 nuget Microsoft.Extensions.Options.ConfigurationExtensions 10.0.16
