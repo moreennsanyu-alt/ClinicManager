@@ -5,10 +5,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="ServiceStack" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
   </ItemGroup>
 
