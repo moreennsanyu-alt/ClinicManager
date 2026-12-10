@@ -1,16 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
-
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
     <OutputType>Exe</OutputType>
     <EnableNUnitRunner>true</EnableNUnitRunner>
     <TestingPlatformDotnetTestSupport>true</TestingPlatformDotnetTestSupport>
   </PropertyGroup>
-
   <ItemGroup>
     <ProjectReference Include="..\..\Server\ClinicManager.ServiceInterface\ClinicManager.ServiceInterface.csproj" />
     <ProjectReference Include="..\..\Server\ClinicManager.ServiceModel\ClinicManager.ServiceModel.csproj" />
     <ProjectReference Include="..\..\Server\ServiceStack.OrmLite.Sqlite.Core\ServiceStack.OrmLite.Sqlite.Core.csproj" />
   </ItemGroup>
-
+  <Import Project="..\..\..\.paket\Paket.Restore.targets" />
 </Project>
