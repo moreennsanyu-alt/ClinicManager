@@ -1,1 +1,10 @@
-
+xunit.v3
+Xunit.DependencyInjection
+Xunit.OpenCategories.V3
+Microsoft.Testing.Extensions.CodeCoverage
+Microsoft.Testing.Extensions.HtmlReport
+NSubstitute
+NSubstitute.Analyzers.CSharp
+FluentAssertions
+Verify
+PolySharp
