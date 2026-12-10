@@ -1,0 +1,7 @@
+NUnit
+NUnit3TestAdapter
+ServiceStack
+ServiceStack.OrmLite
+ServiceStack.Kestrel
+Microsoft.Testing.Extensions.CodeCoverage
+Microsoft.Testing.Extensions.HtmlReport
