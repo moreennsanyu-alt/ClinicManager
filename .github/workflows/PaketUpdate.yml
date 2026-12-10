@@ -28,17 +28,34 @@ jobs:
       - name: Run Paket Update
         run: dotnet paket update
 
-      - name: Commit Paket Update
-        shell: pwsh
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add paket.lock
-
-          if (git diff --cached --quiet) {
-            Write-Host "No Paket changes to commit."
-            exit 0
-          }
-
-          git commit -m "chore(deps): update Paket dependencies"
-          git push
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          
+          # Branch Configuration
+          branch: feature/paket-update
+          delete-branch: true
+          
+          # PR Content
+          title: "Paket Dependency Update"
+          body: |
+            ## Manual Update Triggered
+            
+            This update was triggered manually by @${{ github.actor }}.
+            
+            **Changes:**
+            - `paket.lock` (Updated versions)
+            - `paket.references` (If applicable)
+            
+          # COMMIT IDENTITY CONFIGURATION
+          # This maps the commit to the user who pressed the button
+          author: ${{ github.actor }} <${{ github.actor_id }}+${{ github.actor }}@users.noreply.github.com>
+          committer: GitHub <noreply@github.com>
+          commit-message: "chore(deps): update paket dependencies"
+          
+          # Labels
+          labels: |
+            dependencies
+            manual-trigger
+            
