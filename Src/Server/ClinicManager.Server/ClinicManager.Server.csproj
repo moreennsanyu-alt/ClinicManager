@@ -15,14 +15,6 @@
     <Using Include="ServiceStack" />
   </ItemGroup>
 
-  <ItemGroup>
-    <PackageReference Include="ServiceStack" />
-    <PackageReference Include="ServiceStack.Extensions" />
-    <PackageReference Include="ServiceStack.Server" />
-    <PackageReference Include="ServiceStack.OpenApi.Microsoft" />
-    <PackageReference Include="ServiceStack.Jobs" />
-    <PackageReference Include="Scalar.AspNetCore" />
-  </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\ServiceStack.OrmLite.Sqlite.Core\ServiceStack.OrmLite.Sqlite.Core.csproj" />
