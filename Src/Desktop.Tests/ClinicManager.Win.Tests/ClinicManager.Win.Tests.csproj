@@ -10,19 +10,4 @@
     <ProjectReference Include="..\..\Desktop\ClinicManager.Win\ClinicManager.Win.csproj" />
   </ItemGroup>
 
-<ItemGroup>
-  <PackageReference Include="xunit.v3" />
-  <PackageReference Include="Xunit.DependencyInjection" />
-  <PackageReference Include="Xunit.OpenCategories.V3" />
-  <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
-  <PackageReference Include="Microsoft.Testing.Extensions.HtmlReport" />
-  <PackageReference Include="NSubstitute" />
-  <PackageReference Include="NSubstitute.Analyzers.CSharp" PrivateAssets="all" />
-  <PackageReference Include="FluentAssertions" />
-  <PackageReference Include="Verify" />
-  <PackageReference Include="PolySharp" >
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
-  </PackageReference>
-</ItemGroup>
 </Project>
