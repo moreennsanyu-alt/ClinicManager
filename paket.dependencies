@@ -37,9 +37,7 @@ nuget Microsoft.Extensions.Options.ConfigurationExtensions 11.0.1
 nuget Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore 11.0.1
 nuget Microsoft.Extensions.ServiceDiscovery 9.1.0
 
-// ---- ASP.NET Core / EF Core ----
-nuget Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore 11.0.1
-nuget Microsoft.AspNetCore.Identity.EntityFrameworkCore 11.0.1
+// ---- ASP.NET Core ----
 nuget Microsoft.AspNetCore.Mvc.Testing 11.0.1
 nuget Microsoft.AspNetCore.OpenApi 11.0.1
 nuget Microsoft.Data.Sqlite.Core 11.0.1
