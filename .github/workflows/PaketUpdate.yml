@@ -1,10 +1,12 @@
-name: Automatic Paket Update
+name: Manual Paket Update
 
 on:
-  push:
-    paths:
-      - 'paket.dependencies'
   workflow_dispatch:
+    inputs:
+      update_group:
+        description: 'Specific group to update (optional, leave empty for all)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -21,14 +23,29 @@ jobs:
       - name: Setup .NET
         uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '11.0.100'
+          dotnet-version: '11.0.100' # Adjust to match your SDK version
 
       - name: Restore Local Tools
         run: dotnet tool restore
 
-      - name: Run Paket Update
-        run: dotnet paket update
+      - name: Extract Split Archive
+        shell: pwsh
+        env:
+          ZIP_PWD: ${{ secrets.DXPASS }}
+        run: |
+          $packageName = "lib/packages/dx.zip.001"
+          $outputDir = "support/nupkg"
 
+          if (!(Test-Path $outputDir)) { New-Item -ItemType Directory -Path $outputDir }
+
+          # Access the environment variable using $env:
+          & 7z x "$packageName" -p"$env:ZIP_PWD" "-o$outputDir" -y
+    
+      - name: Run Paket Update
+        id: paket
+        run: dotnet paket update
+          
+      
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v7
         with:
@@ -58,5 +75,5 @@ jobs:
           # Labels
           labels: |
             dependencies
-            manual-trigger
-            
+            manual
+            -trigger
