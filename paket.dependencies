@@ -1,6 +1,6 @@
 source https://api.nuget.org/v3/index.json
 
-storage: none
+storage: packages
 strategy: min
 lowest_matching: true
 copy_local: true
