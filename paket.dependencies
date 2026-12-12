@@ -194,8 +194,7 @@ nuget DevExpress.DataAccess 24.2.15
 nuget DevExpress.Document.Processor 24.2.15
 nuget DevExpress.Drawing.Skia 24.2.15
 nuget DevExpress.RichEdit.Export 24.2.15
-nuget DevExpress.Scaffolding.Core 24.2.15
-nuget DevExpress.Scaffolding.EFCore 24.2.15
+nuget DevExpress.Wpf.Reporting 24.2.15
 nuget DevExpress.Wpf.Accordion 24.2.15
 nuget DevExpress.Wpf.Carousel 24.2.15
 nuget DevExpress.Wpf.Charts 24.2.15
