@@ -6,7 +6,7 @@ strategy: min
 lowest_matching: true
 copy_local: true
 specific_version: false
-framework: netstandard2.1,netstandard2.0,net11.0, net11.0-windows
+framework: netstandard2.1,netstandard2.0,net11.0, net11.0-windows,net48
 
 // ---- Microsoft.Extensions (11.0.1) ----
 nuget Microsoft.Extensions.Caching.Memory 11.0.1
