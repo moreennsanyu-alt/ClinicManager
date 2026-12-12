@@ -8,63 +8,63 @@ copy_local: true
 specific_version: false
 framework: netstandard2.1,netstandard2.0,net11.0, net11.0-windows
 
-// ---- Microsoft.Extensions (11.0.0) ----
-nuget Microsoft.Extensions.Caching.Memory 11.0.0
-nuget Microsoft.Extensions.Configuration 11.0.0
-nuget Microsoft.Extensions.Configuration.Binder 11.0.0
-nuget Microsoft.Extensions.Configuration.Json 11.0.0
-nuget Microsoft.Extensions.DependencyInjection 11.0.0
-nuget Microsoft.Extensions.DependencyInjection.Abstractions 11.0.0
-nuget Microsoft.Extensions.Diagnostics.HealthChecks 11.0.0
-nuget Microsoft.Extensions.Hosting 11.0.0
-nuget Microsoft.Extensions.Hosting.Abstractions 11.0.0
-nuget Microsoft.Extensions.Http 11.0.0
-nuget Microsoft.Extensions.Http.Resilience 11.0.0
-nuget Microsoft.Extensions.Logging 11.0.0
-nuget Microsoft.Extensions.Logging.Abstractions 11.0.0
-nuget Microsoft.Extensions.Logging.Console 11.0.0
-nuget Microsoft.Extensions.Options 11.0.0
-nuget Microsoft.Extensions.Options.DataAnnotations 11.0.0
-nuget Microsoft.Extensions.Primitives 11.0.0
-nuget Microsoft.Extensions.Resilience 11.0.0
-nuget Microsoft.Extensions.Configuration.CommandLine 11.0.0
-nuget Microsoft.Extensions.Configuration.EnvironmentVariables 11.0.0
-nuget Microsoft.Extensions.Configuration.FileExtensions 11.0.0
-nuget Microsoft.Extensions.Configuration.UserSecrets 11.0.0
-nuget Microsoft.Extensions.Configuration.Xml 11.0.0
-nuget Microsoft.Extensions.Logging.Debug 11.0.0
-nuget Microsoft.Extensions.Options.ConfigurationExtensions 11.0.0
-nuget Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore 11.0.0
+// ---- Microsoft.Extensions (11.0.1) ----
+nuget Microsoft.Extensions.Caching.Memory 11.0.1
+nuget Microsoft.Extensions.Configuration 11.0.1
+nuget Microsoft.Extensions.Configuration.Binder 11.0.1
+nuget Microsoft.Extensions.Configuration.Json 11.0.1
+nuget Microsoft.Extensions.DependencyInjection 11.0.1
+nuget Microsoft.Extensions.DependencyInjection.Abstractions 11.0.1
+nuget Microsoft.Extensions.Diagnostics.HealthChecks 11.0.1
+nuget Microsoft.Extensions.Hosting 11.0.1
+nuget Microsoft.Extensions.Hosting.Abstractions 11.0.1
+nuget Microsoft.Extensions.Http 11.0.1
+nuget Microsoft.Extensions.Http.Resilience 11.0.1
+nuget Microsoft.Extensions.Logging 11.0.1
+nuget Microsoft.Extensions.Logging.Abstractions 11.0.1
+nuget Microsoft.Extensions.Logging.Console 11.0.1
+nuget Microsoft.Extensions.Options 11.0.1
+nuget Microsoft.Extensions.Options.DataAnnotations 11.0.1
+nuget Microsoft.Extensions.Primitives 11.0.1
+nuget Microsoft.Extensions.Resilience 11.0.1
+nuget Microsoft.Extensions.Configuration.CommandLine 11.0.1
+nuget Microsoft.Extensions.Configuration.EnvironmentVariables 11.0.1
+nuget Microsoft.Extensions.Configuration.FileExtensions 11.0.1
+nuget Microsoft.Extensions.Configuration.UserSecrets 11.0.1
+nuget Microsoft.Extensions.Configuration.Xml 11.0.1
+nuget Microsoft.Extensions.Logging.Debug 11.0.1
+nuget Microsoft.Extensions.Options.ConfigurationExtensions 11.0.1
+nuget Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore 11.0.1
 nuget Microsoft.Extensions.ServiceDiscovery 9.1.0
 
 // ---- ASP.NET Core / EF Core ----
-nuget Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore 11.0.0
-nuget Microsoft.AspNetCore.Identity.EntityFrameworkCore 11.0.0
-nuget Microsoft.AspNetCore.Mvc.Testing 11.0.0
-nuget Microsoft.AspNetCore.OpenApi 11.0.0
-nuget Microsoft.Data.Sqlite.Core 11.0.0
+nuget Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore 11.0.1
+nuget Microsoft.AspNetCore.Identity.EntityFrameworkCore 11.0.1
+nuget Microsoft.AspNetCore.Mvc.Testing 11.0.1
+nuget Microsoft.AspNetCore.OpenApi 11.0.1
+nuget Microsoft.Data.Sqlite.Core 11.0.1
 nuget SQLite3MC.PCLRaw.bundle 2.7.1
 nuget Scalar.AspNetCore 3.4.0
 
 // ---- BCL / System ----
-nuget Microsoft.Bcl.AsyncInterfaces 11.0.0
+nuget Microsoft.Bcl.AsyncInterfaces 11.0.1
 nuget Microsoft.CodeAnalysis 5.12.0
 nuget Microsoft.VisualBasic 10.3.0
-nuget Microsoft.Windows.Compatibility 11.0.0
-nuget System.Collections.Immutable 11.0.0
-nuget System.Configuration.ConfigurationManager 11.0.0
-nuget System.Diagnostics.DiagnosticSource 11.0.0
+nuget Microsoft.Windows.Compatibility 11.0.1
+nuget System.Collections.Immutable 11.0.1
+nuget System.Configuration.ConfigurationManager 11.0.1
+nuget System.Diagnostics.DiagnosticSource 11.0.1
 nuget System.IdentityModel.Tokens.Jwt 8.23.0
 nuget System.Memory 4.6.3
 nuget System.Net.Http 4.3.4
-nuget System.Reflection.Metadata 11.0.0
+nuget System.Reflection.Metadata 11.0.1
 nuget System.Runtime.CompilerServices.Unsafe 6.1.2
 nuget System.Security.AccessControl 6.0.1
-nuget System.Security.Cryptography.Xml 11.0.0
-nuget System.Text.Json 11.0.0
+nuget System.Security.Cryptography.Xml 11.0.1
+nuget System.Text.Json 11.0.1
 nuget System.Text.RegularExpressions 4.3.1
 nuget System.ValueTuple 4.6.2
-nuget System.Security.Cryptography.Pkcs 11.0.0
+nuget System.Security.Cryptography.Pkcs 11.0.1
 
 // ---- MSBuild (18.12.2) ----
 nuget Microsoft.Build.Tasks.Core 18.12.2
@@ -186,45 +186,4 @@ nuget MimeKit 5.0.0
 nuget QuestPDF 2026.9.2
 nuget Verify.QuestPDF 3.1.0
 nuget WixSharp_wix4 2.14.2
-
-// ---- DevExpress (24.2.15) ----
-nuget DevExpress.Wpf 24.2.15
-nuget DevExpress.Wpf.Themes.All 24.2.15
-nuget DevExpress.Wpf.Scheduling 24.2.15
-nuget DevExpress.DataAccess 24.2.15
-nuget DevExpress.Document.Processor 24.2.15
-nuget DevExpress.Drawing.Skia 24.2.15
-nuget DevExpress.RichEdit.Export 24.2.15
-nuget DevExpress.Wpf.Reporting 24.2.15
-nuget DevExpress.Wpf.Accordion 24.2.15
-nuget DevExpress.Wpf.Carousel 24.2.15
-nuget DevExpress.Wpf.Charts 24.2.15
-nuget DevExpress.Wpf.Core.Extensions 24.2.15
-nuget DevExpress.Wpf.Diagram 24.2.15
-nuget DevExpress.Wpf.Dialogs 24.2.15
-nuget DevExpress.Wpf.Docking 24.2.15
-nuget DevExpress.Wpf.DocumentViewer.Core 24.2.15
-nuget DevExpress.Wpf.ExpressionEditor 24.2.15
-nuget DevExpress.Wpf.Gantt 24.2.15
-nuget DevExpress.Wpf.Gauges 24.2.15
-nuget DevExpress.Wpf.Grid 24.2.15
-nuget DevExpress.Wpf.LayoutControl 24.2.15
-nuget DevExpress.Wpf.Map 24.2.15
-nuget DevExpress.Wpf.NavBar 24.2.15
-nuget DevExpress.Wpf.PdfViewer 24.2.15
-nuget DevExpress.Wpf.PivotGrid 24.2.15
-nuget DevExpress.Wpf.Printing 24.2.15
-nuget DevExpress.Wpf.PrismAdapters 24.2.15
-nuget DevExpress.Wpf.PropertyGrid 24.2.15
-nuget DevExpress.Wpf.Ribbon 24.2.15
-nuget DevExpress.Wpf.RichEdit 24.2.15
-nuget DevExpress.Wpf.SchedulingReporting 24.2.15
-nuget DevExpress.Wpf.SpellChecker 24.2.15
-nuget DevExpress.Wpf.Spreadsheet 24.2.15
-nuget DevExpress.Wpf.TreeMap 24.2.15
-nuget DevExpress.Wpf.TypedStyles 24.2.15
-nuget DevExpress.Mvvm 24.2.15
-nuget DevExpress.Mvvm.CodeGenerators 22.1.1
-nuget DevExpress.Wpf.ThemesLW 24.2.15
-nuget DevExpress.Wpf.Themes.Win11Light 24.2.15
-nuget DevExpress.Wpf.Themes.Win11Dark 24.2.15
+ 
