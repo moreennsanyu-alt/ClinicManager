@@ -99,7 +99,7 @@ class Build : FalloutBuild
 			
             DotNetRestore(s => s
                    .SetProjectFile(Solution)
-                   .SetConfigFile(RootDirectory / "nuget.config")
+                   //.SetConfigFile(RootDirectory / "nuget.config")
                    .EnableNoCache());
 	
         });
