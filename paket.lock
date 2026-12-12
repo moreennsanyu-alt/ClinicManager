@@ -1,4 +1,4 @@
-STORAGE: NONE
+STORAGE: PACKAGES
 STRATEGY: MIN
 LOWEST_MATCHING: TRUE
 COPY-LOCAL: TRUE
@@ -1613,8 +1613,6 @@ NUGET
       DevExpress.Printing.Core (24.2.15) - restriction: || (== net10.0) (== net10.0-windows7.0)
       DevExpress.RichEdit.Core (24.2.15) - restriction: || (== net10.0) (== net10.0-windows7.0)
       System.Drawing.Common (>= 4.7.2) - restriction: || (== net10.0) (== net10.0-windows7.0)
-    DevExpress.Scaffolding.Core (24.2.15)
-    DevExpress.Scaffolding.EFCore (24.2.15)
     DevExpress.Sparkline.Core (24.2.15) - restriction: || (== net10.0) (== net10.0-windows7.0)
       DevExpress.Data (24.2.15) - restriction: || (== net10.0) (== net10.0-windows7.0)
       DevExpress.Drawing (24.2.15) - restriction: || (== net10.0) (== net10.0-windows7.0)
@@ -1659,6 +1657,7 @@ NUGET
     DevExpress.Wpf.Printing (24.2.15)
     DevExpress.Wpf.PrismAdapters (24.2.15)
     DevExpress.Wpf.PropertyGrid (24.2.15)
+    DevExpress.Wpf.Reporting (24.2.15)
     DevExpress.Wpf.Ribbon (24.2.15)
     DevExpress.Wpf.RichEdit (24.2.15)
     DevExpress.Wpf.Scheduling (24.2.15)
