@@ -66,35 +66,3 @@ Humanizer.Core
 Utf8StringInterpolation
 Newtonsoft.Json
 
-# DevExpress
-DevExpress.Wpf.Scheduling
-DevExpress.DataAccess
-DevExpress.Document.Processor
-DevExpress.Drawing.Skia
-DevExpress.RichEdit.Export
-DevExpress.Wpf.Accordion
-DevExpress.Wpf.Carousel
-DevExpress.Wpf.Charts
-DevExpress.Wpf.Core.Extensions
-DevExpress.Wpf.Dialogs
-DevExpress.Wpf.Docking
-DevExpress.Wpf.ExpressionEditor
-DevExpress.Wpf.Gauges
-DevExpress.Wpf.Grid
-DevExpress.Wpf.LayoutControl
-DevExpress.Wpf.Map
-DevExpress.Wpf.NavBar
-DevExpress.Wpf.PdfViewer
-DevExpress.Wpf.PivotGrid
-DevExpress.Wpf.Printing
-DevExpress.Wpf.PrismAdapters
-DevExpress.Wpf.PropertyGrid
-DevExpress.Wpf.Ribbon
-DevExpress.Wpf.RichEdit
-DevExpress.Wpf.SchedulingReporting
-DevExpress.Wpf.SpellChecker
-DevExpress.Mvvm
-DevExpress.Mvvm.CodeGenerators
-DevExpress.Wpf.ThemesLW
-DevExpress.Wpf.Themes.Win11Dark
-DevExpress.Wpf.Themes.Win11Light
