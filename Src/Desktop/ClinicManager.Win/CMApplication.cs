@@ -9,6 +9,7 @@ using System.Runtime.CompilerServices;
 using System.Windows.Media;
 using Container = DryIoc.Container;
 using System.Runtime;
+using Prism.Modularity;
 
 namespace ClinicManager.Win;
 
