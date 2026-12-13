@@ -50,7 +50,6 @@ global using CommunityToolkit.Mvvm.Messaging;
 // DryIoc / expression compiler
 global using DryIoc;
 global using DryIoc.Microsoft.DependencyInjection;
-global using FastExpressionCompiler;
 
 // WPF helpers
 global using GongSolutions.Wpf.DragDrop;
