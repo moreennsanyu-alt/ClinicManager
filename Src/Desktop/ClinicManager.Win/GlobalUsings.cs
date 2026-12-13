@@ -5,3 +5,6 @@ global using ClinicManager.Win.Presentation.Converters;
 global using ClinicManager.Win.Presentation.Behaviors;
 global using ClinicManager.Win.Presentation.Mvvm;
 global using ClinicManager.Win.Presentation.Controls;
+global using CommunityToolkit.Mvvm.ComponentModel;
+global using CommunityToolkit.Mvvm.Input;
+global using CommunityToolkit.Mvvm.DependencyInjection;
