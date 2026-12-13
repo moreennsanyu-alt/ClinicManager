@@ -4,7 +4,7 @@ using System.Windows;
 
 namespace ClinicManager.Win;
 
-public partial class App : PrismApplication
+public partial class App : CMApplication
 {
     protected override Window CreateShell()
     {
