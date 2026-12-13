@@ -1,7 +1,7 @@
 
 namespace ClinicManager.Win.ViewModels;
 
-public partial class ShellViewModel
+public partial class ShellViewModel : ViewModelBase
 {
 
   
