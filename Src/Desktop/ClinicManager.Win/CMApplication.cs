@@ -1,11 +1,36 @@
 using Prism.DryIoc;
 using Prism.Ioc;
 using System.Windows;
+using DryIoc;
+using DryIoc.Microsoft.DependencyInjection;
+using Microsoft.Extensions.DependencyInjection;
+using Prism.Regions;
+using System.Runtime.CompilerServices;
+using System.Windows.Media;
+using Container = DryIoc.Container;
+using System.Runtime;
 
 namespace ClinicManager.Win;
 
 public partial class CMApplication : PrismApplication
 {
+        /// <summary>
+    /// Prism's DryIoc container with the Microsoft.Extensions.DependencyInjection adapter,
+    /// so anything registered on an IServiceCollection (HttpClientFactory, logging, options...) is resolvable by Prism too.
+    /// </summary>
+    protected override IContainerExtension CreateContainerExtension()
+    {
+        var services = new ServiceCollection();
+        ConfigureServices(services);
+
+        var container = new Container(CreateContainerRules())
+            .WithDependencyInjectionAdapter(services);
+
+        return new DryIocContainerExtension(container);
+    }
+
+    public abstract void ConfigureServices(IServiceCollection services);
+    
     protected override Rules CreateContainerRules()
     {
         return Rules.Default.WithConcreteTypeDynamicRegistrations(reuse: Reuse.Transient)
