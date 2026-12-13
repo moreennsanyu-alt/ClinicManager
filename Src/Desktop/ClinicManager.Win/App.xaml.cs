@@ -6,6 +6,11 @@ namespace ClinicManager.Win;
 
 public partial class App : CMApplication
 {
+    public override void ConfigureServices(IServiceCollection services)
+    {
+    
+    }
+    
     protected override Window CreateShell()
     {
         return Container.Resolve<ShellWindow>();
