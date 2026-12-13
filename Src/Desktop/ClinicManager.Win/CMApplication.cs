@@ -12,7 +12,7 @@ using System.Runtime;
 
 namespace ClinicManager.Win;
 
-public partial class CMApplication : PrismApplication
+public abstract class CMApplication : PrismApplication
 {
         /// <summary>
     /// Prism's DryIoc container with the Microsoft.Extensions.DependencyInjection adapter,
