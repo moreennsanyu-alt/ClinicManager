@@ -32,6 +32,7 @@ global using System.Net.Http;
 global using System.Text.Json;
 global using System.Text.RegularExpressions;
 global using System.IO;
+global using System.ComponentModel.DataAnnotations;
 
 // Prism (v9 namespaces)
 global using Prism.Commands;
