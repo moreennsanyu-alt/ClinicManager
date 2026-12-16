@@ -16,9 +16,9 @@
   </Folder>
 
   <Folder Name="/Src/">
-    <Project Path="Src/Desktop/ClinicManager/ClinicManager.csproj" />
-    <Project Path="Src/Desktop/ClinicManager.Win/ClinicManager.Win.csproj" />
-    <Project Path="Src/Desktop/ClinicManager.Server/ClinicManager.Server.csproj" />
+    <Project Path="Src/ClinicManager/ClinicManager.csproj" />
+    <Project Path="Src/ClinicManager.Win/ClinicManager.Win.csproj" />
+    <Project Path="Src/ClinicManager.Server/ClinicManager.Server.csproj" />
   </Folder>
 
   <Folder Name="/Tests/">
