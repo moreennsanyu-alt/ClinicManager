@@ -1,6 +1,4 @@
 namespace ClinicManager.E2E.Tests;
-using DevExpress.EasyTest.Framework;
-[assembly: Xunit.v3.Parallelization(Mode = Xunit.Sdk.ParallelMode.None)]
 
 public  class SampleTest
 {
