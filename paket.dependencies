@@ -85,6 +85,7 @@ nuget System.Text.Json 10.0.16
 nuget System.Threading.Tasks.Dataflow 9.0.23
 nuget System.Threading.Tasks.Extensions 4.6.3
 nuget System.ValueTuple 4.6.2
+nuget System.Security.AccessControl 6.0.1
 
 // Microsoft / framework
 nuget Microsoft.Bcl.AsyncInterfaces 10.0.16
