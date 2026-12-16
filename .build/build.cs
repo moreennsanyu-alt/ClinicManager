@@ -36,7 +36,7 @@ class Build : FalloutBuild
        - Microsoft VSCode           https://fallout.build/vscode
     */
 
-    public static int Main() => Execute<Build>( x => x.Tests);
+    public static int Main() => Execute<Build>( x => x.E2ETests);
 
     [Parameter("The solution configuration to build. Default is 'Debug' (local) or 'CI' (server).")]
     readonly Configuration Configuration = IsLocalBuild ? Configuration.Debug : Configuration.CI;
@@ -150,7 +150,7 @@ class Build : FalloutBuild
         });
         
     Target E2ETests => _ => _
-        .DependsOn(Compile)
+       // .DependsOn(Compile)
         .Executes(() =>
         {
             var testProjectNames = new[] { "ClinicManager.E2E.Tests" };
@@ -168,7 +168,7 @@ class Build : FalloutBuild
                 .SetConfiguration(Configuration.Debug)
                 .SetProcessEnvironmentVariable("DOTNET_CLI_UI_LANGUAGE", "en-US")
                 .SetProcessEnvironmentVariable("NUNIT_RESULTS_DIRECTORY", TestResultsDirectory)
-                .EnableNoBuild()
+                //.EnableNoBuild()
                 .CombineWith(
                     testCombinations,
                     (settings, v) => settings
