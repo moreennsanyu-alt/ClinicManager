@@ -50,5 +50,5 @@ jobs:
           Set-ItemProperty -Path "HKCU:\Control Panel\Desktop" -Name "ScreenSaveActive" -Value 0
           
       - name: Run Fallout
-        run: dotnet run "Tests\ClinicManager.E2E.Tests\ClinicManager.E2E.Tests.csproj"
+        run: dotnet run --project "Tests\ClinicManager.E2E.Tests\ClinicManager.E2E.Tests.csproj"
 
