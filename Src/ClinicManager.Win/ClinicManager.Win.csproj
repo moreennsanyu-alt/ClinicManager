@@ -6,5 +6,9 @@
     <UseWindowsForms>true</UseWindowsForms>
     <AssemblyName>ClinicMgr</AssemblyName>
   </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ClinicManager\ClinicManager.csproj" />
+  </ItemGroup>
   <Import Project="..\..\..\.paket\Paket.Restore.targets" />
 </Project>
