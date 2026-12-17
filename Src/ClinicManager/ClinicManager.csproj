@@ -4,6 +4,18 @@
     <TargetFramework>net48</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <AssemblyName>ClinicMgrMod</AssemblyName>
+    <Deterministic>False</Deterministic>
   </PropertyGroup>
+
+  <ItemGroup>
+        <EmbeddedResource Include="**\*.svg" />
+        <EmbeddedResource Include="**\*.png" />
+        <EmbeddedResource Include="**\*.jpg" />
+        <EmbeddedResource Include="**\*.jpeg" />
+        <EmbeddedResource Include="**\*.bmp" />
+        <EmbeddedResource Include="**\*.gif" />
+        <EmbeddedResource Include="**\*.xafml" />
+        <EmbeddedResource Remove="bin\**" />
+  </ItemGroup>
   <Import Project="..\..\.paket\Paket.Restore.targets" />
 </Project>
